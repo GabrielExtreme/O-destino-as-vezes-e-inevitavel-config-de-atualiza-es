@@ -1,12 +1,46 @@
 {
-  "latest_version": "1.0.0",
-  "download_url": "https://github.com/GabrielExtreme/O-destino-as-vezes-e-inevitavel-config-de-atualiza-esg/releases/latest",
+  "latest_version": "2.0.0",
+  "download_url": "https://gabrielbm09.itch.io/fate-sometimes-inevitable",
   "news": {
-    "pt_BR": "Bem-vindo ao Capítulo 1! Em breve novidades do próximo capítulo.",
-    "en": "Welcome to Chapter 1! News about the next chapter coming soon."
+    "pt_BR": "Atualização v2.0.0 disponível! Novo modo Difícil, nova animação de armadilha, melhorias de desempenho e botão do itch.io.",
+    "en": "Update v2.0.0 is out! New Hard mode, new trap animation, performance improvements, and itch.io button.",
+    "es": "¡Actualización v2.0.0 disponible! Nuevo modo Difícil, nueva animación de trampa, mejoras de rendimiento y botón de itch.io.",
+    "fr": "Mise à jour v2.0.0 disponible ! Nouveau mode Difficile, nouvelle animation de piège, améliorations des performances et bouton itch.io.",
+    "de": "Update v2.0.0 ist da! Neuer Schwer-Modus, neue Fallen-Animation, Leistungsverbesserungen und itch.io-Button.",
+    "ru": "Обновление v2.0.0 уже доступно! Новый сложный режим, новая анимация ловушки, оптимизация производительности и кнопка itch.io.",
+    "uk": "Оновлення v2.0.0 вже доступне! Новий складний режим, нова анімація пастки, оптимізація продуктивності та кнопка itch.io.",
+    "ja": "アップデート v2.0.0 配信中！新モード「ハード」、新しい罠アニメーション、パフォーマンス改善、itch.ioボタンを追加。",
+    "hi": "अपडेट v2.0.0 आ गया है! नया कठिन मोड, नया ट्रैप एनीमेशन, बेहतर परफॉर्मेंस और itch.io बटन।",
+    "bn": "আপডেট v2.0.0 এসেছে! নতুন কঠিন মোড, নতুন ফাঁদের অ্যানিমেশন, পারফরম্যান্স উন্নতি এবং itch.io বোতাম।",
+    "ar": "التحديث v2.0.0 متاح الآن! الوضع الصعب الجديد، حركة فخ جديدة، تحسينات في الأداء، وزر itch.io.",
+    "ur": "اپ ڈیٹ v2.0.0 دستیاب ہے! نیا مشکل موڈ، نیا ٹریپ اینیمیشن، کارکردگی میں بہتری اور itch.io بٹن۔",
+    "fa": "به‌روزرسانی v2.0.0 منتشر شد! حالت سخت جدید، انیمیشن جدید تله، بهبود عملکرد و دکمه itch.io.",
+    "id": "Pembaruan v2.0.0 tersedia! Mode Sulit baru, animasi jebakan baru, peningkatan performa, dan tombol itch.io.",
+    "ms": "Kemas kini v2.0.0 kini tersedia! Mod Sukar baharu, animasi perangkap baharu, peningkatan prestasi dan butang itch.io.",
+    "vi": "Bản cập nhật v2.0.0 đã ra mắt! Chế độ Khó mới, hoạt ảnh bẫy mới, cải thiện hiệu năng và nút itch.io.",
+    "fil": "Available na ang update v2.0.0! Bagong Mahirap mode, bagong animation ng bitag, mas magandang performance, at itch.io button.",
+    "th": "อัปเดต v2.0.0 มาแล้ว! โหมดยากใหม่ แอนิเมชันกับดักใหม่ ปรับปรุงประสิทธิภาพ และปุ่ม itch.io",
+    "sw": "Sasisho la v2.0.0 linapatikana! Hali mpya ya Ngumu, uhuishaji mpya wa mtego, utendaji ulioboreshwa na kitufe cha itch.io."
   },
   "changelog": {
-    "pt_BR": "• Correção de bugs\n• Melhorias de desempenho",
-    "en": "• Bug fixes\n• Performance improvements"
+    "pt_BR": "• Novo modo Difícil\n• Nova animação ao colocar armadilha\n• Otimizações de FPS e menos engasgos\n• Correção no QTE do coração",
+    "en": "• New Hard mode\n• New trap-placing animation\n• FPS optimizations and reduced stutter\n• Heartbeat QTE fix",
+    "es": "• Nuevo modo Difícil\n• Nueva animación al colocar trampa\n• Optimizaciones de FPS y menos tirones\n• Corrección en el QTE del corazón",
+    "fr": "• Nouveau mode Difficile\n• Nouvelle animation de pose de piège\n• Optimisations FPS et moins de saccades\n• Correction du QTE cardiaque",
+    "de": "• Neuer Schwer-Modus\n• Neue Fallen-Animation\n• FPS-Optimierungen und weniger Ruckler\n• Herzschlag-QTE behoben",
+    "ru": "• Новый сложный режим\n• Новая анимация установки ловушки\n• Оптимизация FPS и меньше фризов\n• Исправление QTE сердцебиения",
+    "uk": "• Новий складний режим\n• Нова анімація встановлення пастки\n• Оптимізація FPS і менше фризів\n• Виправлення QTE серцебиття",
+    "ja": "• 新モード「ハード」\n• 新しい罠設置アニメーション\n• FPS最適化とカクつき軽減\n• 心拍QTEの修正",
+    "hi": "• नया कठिन मोड\n• ट्रैप लगाने का नया एनीमेशन\n• FPS ऑप्टिमाइज़ेशन और कम अटकाव\n• हार्टबीट QTE सुधार",
+    "bn": "• নতুন কঠিন মোড\n• ফাঁদ পাতার নতুন অ্যানিমেশন\n• FPS অপ্টিমাইজেশন ও কম ল্যাগ\n• হার্টবিট QTE ঠিক করা হয়েছে",
+    "ar": "• الوضع الصعب الجديد\n• حركة جديدة لوضع الفخ\n• تحسينات في الإطارات وتقليل التقطيع\n• إصلاح QTE نبضات القلب",
+    "ur": "• نیا مشکل موڈ\n• ٹریپ لگانے کا نیا اینیمیشن\n• FPS بہتری اور کم رکاوٹ\n• دل کی دھڑکن QTE کی درستگی",
+    "fa": "• حالت سخت جدید\n• انیمیشن جدید گذاشتن تله\n• بهینه‌سازی FPS و کاهش لگ\n• رفع مشکل QTE ضربان قلب",
+    "id": "• Mode Sulit baru\n• Animasi memasang jebakan baru\n• Optimasi FPS dan kurangi patah-patah\n• Perbaikan QTE detak jantung",
+    "ms": "• Mod Sukar baharu\n• Animasi memasang perangkap baharu\n• Pengoptimuman FPS dan kurang tersekat\n• Pembetulan QTE degupan jantung",
+    "vi": "• Chế độ Khó mới\n• Hoạt ảnh đặt bẫy mới\n• Tối ưu FPS và giảm giật lag\n• Sửa lỗi QTE nhịp tim",
+    "fil": "• Bagong Mahirap mode\n• Bagong animation sa paglagay ng bitag\n• FPS optimization at mas kaunting stutter\n• Ayos sa heartbeat QTE",
+    "th": "• โหมดยากใหม่\n• แอนิเมชันวางกับดักใหม่\n• ปรับแต่ง FPS และลดอาการกระตุก\n• แก้ไข QTE การเต้นของหัวใจ",
+    "sw": "• Hali mpya ya Ngumu\n• Uhuishaji mpya wa kuweka mtego\n• Uboreshaji wa FPS na kupunguza kukwama\n• Marekebisho ya QTE ya mapigo ya moyo"
   }
 }
