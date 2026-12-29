@@ -1,0 +1,12 @@
+{
+  "latest_version": "1.0.0",
+  "download_url": "https://github.com/GabrielExtreme/O-destino-as-vezes-e-inevitavel-config-de-atualiza-esg/releases/latest",
+  "news": {
+    "pt_BR": "Bem-vindo ao Capítulo 1! Em breve novidades do próximo capítulo.",
+    "en": "Welcome to Chapter 1! News about the next chapter coming soon."
+  },
+  "changelog": {
+    "pt_BR": "• Correção de bugs\n• Melhorias de desempenho",
+    "en": "• Bug fixes\n• Performance improvements"
+  }
+}
